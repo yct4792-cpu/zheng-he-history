@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="both" data-mode="light">
+<head>
+<meta charset="utf-8">
+<title>郑和全史</title>
+<meta name="claude:search" content="A phone-friendly Chinese and English guide to Zheng He and the Ming treasure voyages of 1405 to 1433. It has a timeline, route maps for all seven voyages, the fleet, places visited, people, legacy in Southeast Asia and disputed claims. Also a Cheng Ho history.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f8f8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="郑和全史">
+<!--PWA-->
+<style>
+/* layout: sticky title + language, one scrolling column, five bottom tabs */
+:root{--bg:#f5f8f8;--card:#ffffff;--ink:#14272d;--mute:#54707a;--line:#d5e2e4;--accent:#0b6b78;--copper:#b0391f;--teal:#8a6a14;--soft:#e2f0f1;--sea:#e8f3f5;--land:#ddd3b8;
+--f:"IBM Plex Sans",-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--m:"IBM Plex Mono",ui-monospace,monospace;color-scheme:light}
+:root[data-mode="dark"]{--bg:#0c171a;--card:#132329;--ink:#e3eff1;--mute:#93adb5;--line:#24404a;--accent:#63c4d0;--copper:#f08a6c;--teal:#d8b45a;--soft:#1b353d;--sea:#10252c;--land:#3a4238;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f)}
+body{padding-bottom:110px;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:env(safe-area-inset-top) 0 0}
+header .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+h1{font-size:17px;margin:0;flex:1 1 150px;line-height:1.25;text-wrap:balance}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.seg{display:flex;gap:4px}.seg button{padding:5px 8px;font-size:13px}
+h2{font-size:21px;margin:22px 0 6px;text-wrap:balance}h3{font-size:16px;margin:20px 0 8px}
+p{margin:4px 0}.mute{color:var(--mute);font-size:13px}
+.zh{display:block}.en{display:block}
+.i .zh,.i .en{display:inline}.i .en+.zh::before{content:" · "}
+[data-lang="zh"] .en,[data-lang="en"] .zh{display:none}
+[data-lang="zh"] .i .en+.zh::before{content:""}
+[data-lang="both"] p .zh,[data-lang="both"] .sub .zh{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}.chips button{white-space:nowrap;font-size:13px;border-radius:99px}
+input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:16px}
+.ev{position:relative;margin:14px 0}
+.ev::before{content:"";position:absolute;left:-23px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.ev.key::before{background:var(--copper);border-color:var(--copper);width:10px;height:10px;left:-24px}
+.yr{font:500 13px var(--m);color:var(--copper)}
+.ev b,.card b{display:block}.i b,b.i{display:inline}
+.era{font-size:18px;margin:24px 0 4px}
+.tag{font:500 11px var(--m);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--mute);white-space:nowrap}
+.tree{list-style:none;padding:0;margin:0}.tree .tree{margin-left:10px;border-left:2px solid var(--line);padding-left:10px}
+.node{display:inline-block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:4px 10px;margin:4px 0}
+.node b{font-size:14px}.node span{font-size:12px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.grid .card{margin:0;min-width:0}
+svg{display:block;max-width:100%;height:auto}svg text{fill:var(--ink);font-family:var(--f)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--line);padding:7px 8px 7px 0;text-align:left;vertical-align:top}
+ol.flow{list-style:none;padding:0;counter-reset:s}ol.flow li{counter-increment:s}ol.flow li::before{content:counter(s);font:500 13px var(--m);color:var(--accent)}
+.bar{display:grid;grid-template-columns:104px 1fr 46px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.bar i{display:block;height:12px;border-radius:3px;background:var(--accent)}.bar span:last-child{text-align:right;font-family:var(--m)}
+.bar.f i{background:repeating-linear-gradient(45deg,var(--copper) 0 4px,transparent 4px 7px)}
+.pin{cursor:pointer}.pin circle{fill:var(--copper);stroke:var(--card);stroke-width:2.5}.pin.on circle{fill:var(--accent)}
+.road{display:flex;gap:8px;overflow-x:auto}.road div{flex:0 0 auto;min-width:92px;border-top:3px solid var(--teal);padding-top:4px}
+a{color:var(--accent)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 56px calc(14px + env(safe-area-inset-bottom)) 4px}
+nav button{flex:1;min-width:0;border:0;background:none;padding:4px 0;font-size:12px;line-height:1.2;color:var(--mute)}
+nav button .ic{display:block;font:500 17px var(--m);margin-bottom:2px}
+nav button[aria-selected="true"]{color:var(--accent);background:var(--soft)}
+nav button .zh,nav button .en{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav .en{font-size:10.5px}[data-lang="en"] nav .en{font-size:12px}
+section[hidden],.ev[hidden],h3[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.map{background:var(--sea);border-radius:8px;width:100%;touch-action:manipulation}.map path.land{fill:var(--land);stroke:var(--mute);stroke-width:.8}
+.map .rt{fill:none;stroke:var(--copper);stroke-width:4;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:11 7}.map text{font-size:28px;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.map .pin circle{stroke-width:2;fill:var(--accent)}.map .pin.on circle{fill:var(--copper)}
+.kv{display:grid;grid-template-columns:64px 1fr;gap:4px 10px}.kv span:nth-child(odd){color:var(--mute);font-size:13px}
+.ship{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center}
+.sz{margin:8px 0;font-size:13px}.sz i{display:block;height:11px;border-radius:3px;background:var(--accent)}.sz.c i{background:var(--copper)}
+h1 small{display:block;font:500 11px var(--m);color:var(--mute)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><span class="i"><span class="zh">郑和全史</span> <span class="en">Zheng He</span></span><small>1371 – 1435 · 七下西洋</small></h1>
+<div class="seg" role="group" aria-label="Language"><button data-l="zh">中</button><button data-l="both">中+EN</button><button data-l="en">EN</button></div>
+<button id="mode" aria-label="Light or dark">◐</button>
+</div></header>
+<main class="wrap">
+<section id="life"></section><section id="voyages" hidden></section><section id="fleet" hidden></section><section id="people" hidden></section><section id="legacy" hidden></section>
+</main>
+<nav role="tablist">
+<button role="tab" data-t="life" aria-selected="true"><span class="ic">⏱</span><span class="zh">生平</span><span class="en">Life</span></button>
+<button role="tab" data-t="voyages" aria-selected="false"><span class="ic">◎</span><span class="zh">航程</span><span class="en">Voyages</span></button>
+<button role="tab" data-t="fleet" aria-selected="false"><span class="ic">⛵︎</span><span class="zh">船队</span><span class="en">Fleet</span></button>
+<button role="tab" data-t="people" aria-selected="false"><span class="ic">◉</span><span class="zh">人物</span><span class="en">People</span></button>
+<button role="tab" data-t="legacy" aria-selected="false"><span class="ic">?</span><span class="zh">影响考证</span><span class="en">Legacy</span></button>
+</nav>
+<script>
+const LAND="__LAND__";
+__CONTENT__
+__APP__
+</script>
+<!--SW-->
+</body>
+</html>
